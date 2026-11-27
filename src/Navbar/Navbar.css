@@ -1,0 +1,162 @@
+.adasa-navbar{
+background-color:#161616;
+min-height:80px;
+border-bottom:1px solid #252525;
+direction:rtl;
+}
+
+.adasa-logo{
+color:#fff!important;
+text-decoration:none;
+}
+
+.logo-icon{
+width:48px;
+height:48px;
+color:#f97316;
+}
+
+.logo-icon svg{
+width:100%;
+height:100%;
+}
+
+.logo-title{
+font-size:22px;
+font-weight:800;
+}
+
+.logo-subtitle{
+font-size:11px;
+color: #A25A0B;
+}
+
+.adasa-nav-links{
+background-color:#1c1c1c;
+border:1px solid #292929;
+border-radius:50px;
+padding:5px;
+display:flex;
+gap:5px;
+}
+
+.adasa-nav-links .nav-link{
+color:#999;
+padding:10px 24px;
+border-radius:50px;
+font-size:14px;
+font-weight:600;
+transition:0.3s;
+}
+
+.adasa-nav-links .nav-link:hover{
+color:#fff;
+}
+
+.adasa-nav-links .active-link{
+background-color:#f97316;
+color:#fff;
+}
+
+.navbar-actions{
+direction:rtl;
+}
+
+.search-btn{
+background:none;
+border:0;
+color:#888;
+padding:10px;
+transition:0.3s;
+}
+
+.search-btn:hover{
+color:#f97316;
+}
+
+.read-btn{
+background-color:#f97316;
+color:white;
+border:0;
+border-radius:50px;
+padding:14px 30px;
+font-weight:700;
+transition:0.3s;
+}
+.container-fluid {
+    width: 85%;
+}
+.read-btn:hover{
+background-color:#ea580c;
+color:white;
+transform:translateY(-2px);
+}
+.logo-image{
+width:48px;
+height:48px;
+object-fit:contain;
+}
+@media(max-width:991px){
+
+.adasa-navbar{
+padding:12px 0;
+}
+.search-btn {
+    display: none;
+}
+.adasa-nav-links{
+        margin: 0;
+        width: 100%;
+        border-radius: 15px;
+        padding: 10px;
+}
+
+.adasa-nav-links .nav-link{
+padding:10px 20px;
+}
+
+.navbar-actions{
+margin-top:15px;
+padding-bottom:10px;
+width: 100%;
+}
+
+.navbar-collapse.show{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.navbar-collapse:not(.show){
+display:none;
+}
+
+}
+
+@media(max-width:575px){
+
+.logo-icon{
+width:40px;
+height:40px;
+}
+
+.logo-title{
+font-size:19px;
+}
+
+.logo-subtitle{
+font-size:10px;
+}
+
+.adasa-nav-links .nav-link{
+padding:9px 15px;
+font-size:13px;
+}
+
+.read-btn{
+padding:12px 23px;
+font-size:14px;
+}
+
+}
+.adasa-nav-links .nav-link.active-link{background:#f97316;color:#fff}.navbar-search-panel{position:absolute;z-index:20;top:calc(100% + 8px);left:8%;width:min(420px,84%);display:flex;gap:8px;padding:12px;background:#171717;border:1px solid #333;border-radius:14px;box-shadow:0 15px 35px #0009}.navbar-search-panel input{flex:1;min-width:0;background:#0d0d0d;border:1px solid #333;border-radius:9px;padding:10px;color:#fff;outline:0}.navbar-search-panel button{border:0;border-radius:9px;background:#f97316;color:white;padding:8px 15px}.navbar-search-panel button:last-child{background:#292929}
